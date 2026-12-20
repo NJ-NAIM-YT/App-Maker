@@ -1,0 +1,6 @@
+{
+  "name": "APK Maker",
+  "description": "Write or paste HTML, CSS, and JavaScript, preview live in a phone frame, and package Android APK builds via Capacitor, Gradle, or GitHub Actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

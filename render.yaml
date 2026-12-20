@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: apk-maker
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: APK_TTL_HOURS
+        value: 24
+      - key: MAX_ZIP_MB
+        value: 10
+      - key: MAX_ICON_MB
+        value: 2
+      - key: MAX_CODE_KB
+        value: 500

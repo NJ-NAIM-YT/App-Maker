@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', 'Hind Siliguri', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  html[lang='bn'] body {
+    font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-code {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Prism syntax highlighting — refined light & dark themes */
+.code-editor-surface .token.comment,
+.code-editor-surface .token.prolog,
+.code-editor-surface .token.doctype,
+.code-editor-surface .token.cdata {
+  color: #64748b;
+  font-style: italic;
+}
+
+.code-editor-surface .token.punctuation {
+  color: #475569;
+}
+
+.dark .code-editor-surface .token.punctuation {
+  color: #94a3b8;
+}
+
+.code-editor-surface .token.property,
+.code-editor-surface .token.tag,
+.code-editor-surface .token.boolean,
+.code-editor-surface .token.number,
+.code-editor-surface .token.constant,
+.code-editor-surface .token.symbol,
+.code-editor-surface .token.deleted {
+  color: #0f766e;
+}
+
+.dark .code-editor-surface .token.property,
+.dark .code-editor-surface .token.tag,
+.dark .code-editor-surface .token.boolean,
+.dark .code-editor-surface .token.number,
+.dark .code-editor-surface .token.constant,
+.dark .code-editor-surface .token.symbol,
+.dark .code-editor-surface .token.deleted {
+  color: #5eead4;
+}
+
+.code-editor-surface .token.selector,
+.code-editor-surface .token.attr-name,
+.code-editor-surface .token.string,
+.code-editor-surface .token.char,
+.code-editor-surface .token.builtin,
+.code-editor-surface .token.inserted {
+  color: #047857;
+}
+
+.dark .code-editor-surface .token.selector,
+.dark .code-editor-surface .token.attr-name,
+.dark .code-editor-surface .token.string,
+.dark .code-editor-surface .token.char,
+.dark .code-editor-surface .token.builtin,
+.dark .code-editor-surface .token.inserted {
+  color: #6ee7b7;
+}
+
+.code-editor-surface .token.operator,
+.code-editor-surface .token.entity,
+.code-editor-surface .token.url,
+.code-editor-surface .language-css .token.string,
+.code-editor-surface .style .token.string {
+  color: #b45309;
+}
+
+.dark .code-editor-surface .token.operator,
+.dark .code-editor-surface .token.entity,
+.dark .code-editor-surface .token.url,
+.dark .code-editor-surface .language-css .token.string,
+.dark .code-editor-surface .style .token.string {
+  color: #fcd34d;
+}
+
+.code-editor-surface .token.atrule,
+.code-editor-surface .token.attr-value,
+.code-editor-surface .token.keyword {
+  color: #1d4ed8;
+}
+
+.dark .code-editor-surface .token.atrule,
+.dark .code-editor-surface .token.attr-value,
+.dark .code-editor-surface .token.keyword {
+  color: #93c5fd;
+}
+
+.code-editor-surface .token.function,
+.code-editor-surface .token.class-name {
+  color: #be123c;
+}
+
+.dark .code-editor-surface .token.function,
+.dark .code-editor-surface .token.class-name {
+  color: #fda4af;
+}
+
+/* Synchronized transparent textarea over Prism highlight layer */
+.code-editor-textarea {
+  color: transparent !important;
+  caret-color: #0f172a;
+  background: transparent;
+  resize: none;
+  outline: none;
+  white-space: pre;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+
+.dark .code-editor-textarea {
+  caret-color: #f8fafc;
+}
+
+.code-editor-textarea::selection {
+  background: rgba(16, 185, 129, 0.25);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}
